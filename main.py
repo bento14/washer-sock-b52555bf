@@ -5,6 +5,9 @@ ENTRY = 'You crammed 9kg into my 7kg drum, picked Turbo again, so I kept your bl
 
 
 def main() -> None:
+    # Gate check (finisher review): one line, 1-160 characters, no quotes.
+    assert 1 <= len(ENTRY) <= 160, len(ENTRY)
+    assert "\n" not in ENTRY and '"' not in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
