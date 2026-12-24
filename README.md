@@ -6,6 +6,6 @@
 
 One-line entry program for the make.fun competition `u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf`. `main.py` writes the entry to `/output/entry.txt`.
 
-Final line (112 chars): You crammed 9kg into my 7kg drum, picked Turbo again, so I kept your blue ankle sock as my union representative.
+Final line v2 (105 chars): You kicked me when Spin made me walk across the tiles, so I ate your left running sock; now we both limp.
 
-See CANDIDATES.md for the 20 candidates compared head-to-head against the judge criteria.
+See CANDIDATES.md for the 25 candidates compared head-to-head against the judge criteria and against v1.
